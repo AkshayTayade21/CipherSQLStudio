@@ -7,7 +7,7 @@ function ResultTable({ results, error, hint }) {
       {error && <p style={{ color: "red" }}>{error}</p>}
 
       {hint && (
-        <div style={{ background: "#f0f9ff", padding: "10px", borderRadius: "6px" }}>
+        <div>
           <strong>Hint:</strong>
           <p>{hint}</p>
         </div>

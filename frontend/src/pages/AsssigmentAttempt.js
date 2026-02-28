@@ -92,6 +92,7 @@ function AssigmentAttempt({theme}) {
             onExecute={handleExecute}
             onGetHint={handleGetHint}
             theme={theme}
+            hint={hint}
           />
 
           <ResultTable
