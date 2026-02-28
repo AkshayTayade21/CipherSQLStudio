@@ -1,5 +1,4 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-// import AssigmentList from "./pages/AssigmentList";
 import AssigmentAttempt from "./pages/AsssigmentAttempt";
 import Navbar from "./components/Navbar";
 import "./styles/main.scss";
@@ -21,7 +20,7 @@ function App() {
     <BrowserRouter>
      <Navbar theme={theme} toggleTheme={toggleTheme} />
       <Routes>
-        {/* <Route path="/" element={<AssigmentList />} /> */}
+       
         <Route path="/"  element={<AssigmentAttempt theme={theme}/>} />
       </Routes>
     </BrowserRouter>

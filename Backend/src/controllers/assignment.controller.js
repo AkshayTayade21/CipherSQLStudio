@@ -104,7 +104,7 @@ export const getHint = async (req, res) => {
     );
 
     const assignment = assignmentResult.rows[0];
-
+    console.log("Assigment details"+assignment);
     if (!assignment) {
       return res.status(404).json({ message: "Assignment not found" });
     }
